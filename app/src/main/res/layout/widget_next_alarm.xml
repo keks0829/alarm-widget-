@@ -1,19 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/widget_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/transparent"
+    android:gravity="center"
+    android:orientation="horizontal"
     android:padding="4dp">
+
+    <ImageView
+        android:id="@+id/iv_alarm_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginEnd="7dp"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_alarm_minimal" />
 
     <TextView
         android:id="@+id/tv_next_alarm"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_gravity="center"
         android:background="@android:color/transparent"
-        android:fontFamily="sans-serif-medium"
+        android:fontFamily="sans-serif"
         android:includeFontPadding="false"
+        android:letterSpacing="-0.02"
         android:maxLines="1"
         android:shadowColor="#AA000000"
         android:shadowDx="0"
@@ -21,6 +31,7 @@
         android:shadowRadius="4"
         android:text="—"
         android:textColor="#FFFFFF"
-        android:textSize="32sp" />
+        android:textSize="32sp"
+        android:textStyle="normal" />
 
-</FrameLayout>
+</LinearLayout>
